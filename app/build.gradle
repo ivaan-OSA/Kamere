@@ -1,0 +1,71 @@
+plugins {
+    id 'com.android.application'
+}
+
+// GitHub Actions sets these automatically; locally we fall back to safe defaults.
+def ghRepo = System.getenv("GITHUB_REPOSITORY") ?: "korisnik/granicne-kamere"
+def ghBranch = System.getenv("GITHUB_REF_NAME") ?: "main"
+def runNumber = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger()
+
+android {
+    namespace 'rs.granicne.kamere'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'rs.granicne.kamere'
+        minSdk 24
+        targetSdk 35
+        versionCode runNumber
+        versionName "1.0.${runNumber}"
+        buildConfigField "String", "CAMERAS_URL",
+                "\"https://raw.githubusercontent.com/${ghRepo}/${ghBranch}/data/cameras.json\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    // One fixed key, so every new version installs over the old one.
+    signingConfigs {
+        shared {
+            storeFile file('../keystore/app.keystore')
+            storePassword 'granicne'
+            keyAlias 'granicne'
+            keyPassword 'granicne'
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.shared
+        }
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.shared
+        }
+    }
+
+    // The camera list in /data is also bundled inside the app as a fallback.
+    sourceSets {
+        main {
+            assets.srcDirs += ['../data']
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    def media3 = '1.5.1'
+    implementation "androidx.media3:media3-exoplayer:$media3"
+    implementation "androidx.media3:media3-exoplayer-hls:$media3"
+    implementation "androidx.media3:media3-ui:$media3"
+}

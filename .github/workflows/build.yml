@@ -1,0 +1,46 @@
+name: Napravi APK
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/**'
+      - 'README.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Preuzmi kod
+        uses: actions/checkout@v4
+
+      - name: Pripremi Javu
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Pripremi Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+
+      - name: Napravi APK
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Preimenuj APK
+        run: cp app/build/outputs/apk/release/app-release.apk granicne-kamere.apk
+
+      - name: Objavi APK
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: Granične kamere 1.0.${{ github.run_number }}
+          body: |
+            Preuzmi **granicne-kamere.apk** ispod i instaliraj ga na telefon.
+          files: granicne-kamere.apk
+          make_latest: true
