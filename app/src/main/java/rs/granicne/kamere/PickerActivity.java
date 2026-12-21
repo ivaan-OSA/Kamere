@@ -57,7 +57,8 @@ public class PickerActivity extends Activity {
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
-        root.setBackgroundColor(Ui.BG);
+        root.setBackgroundColor(Ui.BAR);
+        Ui.keepClearOfSystemBars(root);
 
         // top bar
         LinearLayout bar = new LinearLayout(this);
@@ -85,10 +86,12 @@ public class PickerActivity extends Activity {
         root.addView(hs);
 
         statusLine = Ui.text(this, "", 13, Ui.TEXT_DIM, false);
+        statusLine.setBackgroundColor(Ui.BG);
         statusLine.setPadding(Ui.dp(this, 16), Ui.dp(this, 8), Ui.dp(this, 16), 0);
         root.addView(statusLine);
 
         scroll = new ScrollView(this);
+        scroll.setBackgroundColor(Ui.BG);
         list = new LinearLayout(this);
         list.setOrientation(LinearLayout.VERTICAL);
         int p = Ui.dp(this, 12);
@@ -105,7 +108,7 @@ public class PickerActivity extends Activity {
         // Check which cameras work; the list updates while the answers come in.
         List<Camera> toCheck = new ArrayList<>();
         for (Camera c : all) {
-            if (c.custom) alive.put(c.id, true); // own cameras are always listed
+            if (c.custom || c.isWaitOnly()) alive.put(c.id, true); // nothing to check
             else toCheck.add(c);
         }
         checkedCount = 0;
@@ -132,7 +135,7 @@ public class PickerActivity extends Activity {
             return;
         }
         int working = 0;
-        for (Camera c : all) if (!c.custom && Boolean.TRUE.equals(alive.get(c.id))) working++;
+        for (Camera c : all) if (!c.custom && !c.isWaitOnly() && Boolean.TRUE.equals(alive.get(c.id))) working++;
         if (working == 0 && total > 0) {
             // probably no internet: show everything rather than an empty list
             alive.clear();
@@ -206,9 +209,11 @@ public class PickerActivity extends Activity {
             List<Camera> cams = e.getValue();
             Camera first = cams.get(0);
             Set<String> crossings = new HashSet<>();
+            int camCount = 0;
             boolean hasCurrent = false;
             for (Camera c : cams) {
                 crossings.add(c.crossing);
+                if (!c.isWaitOnly()) camCount++;
                 if (c.id.equals(currentId)) hasCurrent = true;
             }
 
@@ -230,7 +235,8 @@ public class PickerActivity extends Activity {
             LinearLayout counts = new LinearLayout(this);
             counts.setPadding(0, Ui.dp(this, 6), 0, 0);
             TextView a = Ui.text(this, "Prelaza: " + crossings.size(), 15, Ui.TEXT_DIM, true);
-            TextView b = Ui.text(this, "Kamera: " + cams.size(), 15, Ui.ACCENT, true);
+            TextView b = Ui.text(this, camCount > 0 ? "Kamera: " + camCount : "\u23F1 samo \u010dekanje",
+                    15, Ui.ACCENT, true);
             b.setPadding(Ui.dp(this, 18), 0, 0, 0);
             counts.addView(a);
             counts.addView(b);
@@ -284,8 +290,13 @@ public class PickerActivity extends Activity {
             }
             for (final Camera c : e.getValue()) {
                 boolean sel = c.id.equals(currentId);
-                String kind = c.isImage() ? "  🖼️ slika" : "  🎥 video";
-                String label = (c.direction.isEmpty() ? "kamera" : c.direction) + kind;
+                String label;
+                if (c.isWaitOnly()) {
+                    label = "\u23F1 nema kamere \u2013 samo \u010dekanje";
+                } else {
+                    String kind = c.isImage() ? "  \uD83D\uDDBC\uFE0F slika" : "  \uD83C\uDFA5 video";
+                    label = (c.direction.isEmpty() ? "kamera" : c.direction) + kind;
+                }
                 TextView btn = Ui.pill(this, (sel ? "✔ " : "") + label,
                         sel ? Ui.CHIP_SELECTED : Ui.BG, sel ? Ui.BAR : Ui.TEXT);
                 btn.setGravity(Gravity.START | Gravity.CENTER_VERTICAL);

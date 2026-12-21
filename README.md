@@ -28,6 +28,8 @@ Novi unos izgleda ovako (zarez između unosa):
 - `refresh`: na koliko sekundi se slika osvežava (samo za `image`)
 - `deadSize`: veličina slike „nema signala“ u bajtovima, da se takva kamera sakrije
 - `referer`: stranica sa koje kamera inače radi (neki sajtovi to traže)
+- `wait`: stranica sa vremenom čekanja (BorderAlarm) za taj prelaz; daje dugme „Čekanje“
+- `type: "wait"`: prelaz bez kamere, kartica prikazuje samo čekanje
 
 Aplikacija pri otvaranju spiska sama proverava koje kamere trenutno rade i prikazuje samo njih.
 
@@ -39,6 +41,10 @@ U meniju aplikacije: **Dodaj svoju kameru**. One se čuvaju samo na tom telefonu
 
 - Srbija: AMSS i MUP Srbije, https://kamere.amss.org.rs
 - Severna Makedonija: JP za državni putevi, https://roads.org.mk/patna-mreza/video-kameri/
+- BiH: AMSRS (gp.satwork.net), BIHAMK
+- Hrvatska: HAK, https://www.hak.hr
+- Bugarska: Agencija za puteve; Moldavija: Carina
+- Čekanje na granicama: https://borderalarm.com
 
 ## Tehnički
 

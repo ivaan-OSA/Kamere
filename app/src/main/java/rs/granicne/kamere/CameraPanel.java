@@ -39,6 +39,8 @@ public final class CameraPanel extends LinearLayout {
 
     public interface Listener {
         void onPickRequested(CameraPanel panel);
+        void onWaitRequested(CameraPanel panel);
+        void onPictureTapped(CameraPanel panel);
         void onFullScreenRequested(CameraPanel panel);
     }
 
@@ -49,6 +51,10 @@ public final class CameraPanel extends LinearLayout {
     private final TextView title;
     private final TextView footer;
     private final TextView fullBtn;
+    private final TextView waitBtn;
+    private final FrameLayout content;
+    private android.webkit.WebView waitView; // shown for crossings without a camera
+    private View tapLayer;
     private final PlayerView playerView;
     private final ImageView imageView;
     private final TextView status;
@@ -82,13 +88,21 @@ public final class CameraPanel extends LinearLayout {
         title.setPadding(Ui.dp(context, 8), 0, Ui.dp(context, 8), 0);
         header.addView(title, new LayoutParams(0, LayoutParams.WRAP_CONTENT, 1f));
 
+        waitBtn = Ui.pill(context, "\u23F1 \u010cekanje", Ui.ACCENT, Ui.CARD);
+        waitBtn.setTextSize(13);
+        waitBtn.setOnClickListener(v -> listener.onWaitRequested(this));
+        waitBtn.setVisibility(View.GONE);
+        LayoutParams wlp = new LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT);
+        wlp.rightMargin = Ui.dp(context, 6);
+        header.addView(waitBtn, wlp);
+
         TextView change = Ui.pill(context, "Promeni", Ui.BG, Ui.TEXT);
         change.setTextSize(13);
         change.setOnClickListener(v -> listener.onPickRequested(this));
         header.addView(change);
 
         // --- picture ---
-        FrameLayout content = new FrameLayout(context);
+        content = new FrameLayout(context);
         content.setBackgroundColor(Color.BLACK);
         LayoutParams clp = new LayoutParams(LayoutParams.MATCH_PARENT, 0, 1f);
         clp.topMargin = Ui.dp(context, 8);
@@ -112,9 +126,9 @@ public final class CameraPanel extends LinearLayout {
         status.setPadding(p * 2, p * 2, p * 2, p * 2);
         content.addView(status, matchParent());
 
-        // Transparent layer: tap the picture to open it full screen.
-        View tapLayer = new View(context);
-        tapLayer.setOnClickListener(v -> listener.onFullScreenRequested(this));
+        // Transparent layer: tap the picture to choose "waiting time" or "change camera".
+        tapLayer = new View(context);
+        tapLayer.setOnClickListener(v -> listener.onPictureTapped(this));
         content.addView(tapLayer, matchParent());
 
         // Round buttons on the right: reload and full screen.
@@ -165,6 +179,7 @@ public final class CameraPanel extends LinearLayout {
 
     public void setCamera(Camera c) {
         camera = c;
+        waitBtn.setVisibility(c != null && c.hasWait() && !c.isWaitOnly() ? View.VISIBLE : View.GONE);
         if (c == null) {
             flag.setText("");
             title.setText("Izaberi kameru");
@@ -200,6 +215,10 @@ public final class CameraPanel extends LinearLayout {
 
     private void reload() {
         if (!started) return;
+        if (waitView != null) {
+            waitView.reload();
+            return;
+        }
         stopPlayback();
         startPlayback();
     }
@@ -210,6 +229,15 @@ public final class CameraPanel extends LinearLayout {
             playerView.setVisibility(View.GONE);
             imageView.setVisibility(View.GONE);
             showStatus("Dodirni „Promeni“ da izabereš kameru");
+            return;
+        }
+        // The page with the waiting time must get the finger itself (scrolling, reporting).
+        tapLayer.setVisibility(camera.isWaitOnly() ? View.GONE : View.VISIBLE);
+        if (camera.isWaitOnly()) {
+            playerView.setVisibility(View.GONE);
+            imageView.setVisibility(View.GONE);
+            showStatus(null);
+            showWaitPage(camera.wait);
             return;
         }
         if (camera.isImage()) {
@@ -233,6 +261,18 @@ public final class CameraPanel extends LinearLayout {
             player = null;
         }
         imageView.setImageDrawable(null);
+        if (waitView != null) {
+            content.removeView(waitView);
+            waitView.destroy();
+            waitView = null;
+        }
+    }
+
+    /** No camera at this crossing: the card shows the waiting-time page instead. */
+    private void showWaitPage(String url) {
+        waitView = Ui.webView(getContext());
+        content.addView(waitView, 0, matchParent()); // under the round buttons
+        waitView.loadUrl(url);
     }
 
     // ---------- live video (HLS / MP4) ----------

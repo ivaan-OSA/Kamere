@@ -9,6 +9,7 @@ public final class Camera {
     public static final String TYPE_HLS = "hls";
     public static final String TYPE_VIDEO = "video";
     public static final String TYPE_IMAGE = "image";
+    public static final String TYPE_WAIT = "wait"; // crossing without a camera: waiting time only
 
     public final String id;
     public final String country;   // "RS" – the side the camera is on ("" for own cameras)
@@ -21,11 +22,12 @@ public final class Camera {
     public final String source;
     public final int refreshSeconds; // for still images
     public final long deadSize;      // byte size of the source's "no signal" picture, 0 = unknown
+    public final String wait;        // web page with the waiting time ("" = none)
     public final boolean custom;
 
     public Camera(String id, String country, String neighbor, String crossing, String direction,
                   String type, String url, String referer, String source,
-                  int refreshSeconds, long deadSize, boolean custom) {
+                  int refreshSeconds, long deadSize, String wait, boolean custom) {
         this.id = id;
         this.country = nz(country).toUpperCase();
         this.neighbor = nz(neighbor).toUpperCase();
@@ -37,6 +39,7 @@ public final class Camera {
         this.source = nz(source);
         this.refreshSeconds = refreshSeconds > 0 ? refreshSeconds : 30;
         this.deadSize = deadSize;
+        this.wait = nz(wait);
         this.custom = custom;
     }
 
@@ -59,6 +62,7 @@ public final class Camera {
                 o.optString("source", ""),
                 o.optInt("refresh", 30),
                 o.optLong("deadSize", 0),
+                o.optString("wait", ""),
                 custom);
     }
 
@@ -74,6 +78,7 @@ public final class Camera {
         o.put("referer", referer);
         o.put("source", source);
         o.put("refresh", refreshSeconds);
+        if (!wait.isEmpty()) o.put("wait", wait);
         return o;
     }
 
@@ -88,6 +93,14 @@ public final class Camera {
     /** Group in the picker, e.g. "RS-HU". */
     public String groupKey() {
         return custom ? "*" : country + "-" + neighbor;
+    }
+
+    public boolean isWaitOnly() {
+        return TYPE_WAIT.equals(type);
+    }
+
+    public boolean hasWait() {
+        return !wait.isEmpty();
     }
 
     public boolean isImage() {

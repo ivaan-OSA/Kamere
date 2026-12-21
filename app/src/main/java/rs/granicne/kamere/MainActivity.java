@@ -58,7 +58,8 @@ public class MainActivity extends Activity implements CameraPanel.Listener {
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
-        root.setBackgroundColor(Ui.BG);
+        root.setBackgroundColor(Ui.BAR);
+        Ui.keepClearOfSystemBars(root); // the top line no longer sits under the notification bar
 
         // --- top: title bar + set tabs ---
         LinearLayout top = new LinearLayout(this);
@@ -100,6 +101,7 @@ public class MainActivity extends Activity implements CameraPanel.Listener {
 
         // --- the two cameras ---
         panelsBox = new LinearLayout(this);
+        panelsBox.setBackgroundColor(Ui.BG);
         panelsBox.setPadding(pad, pad, pad, pad);
         root.addView(panelsBox, new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
@@ -244,7 +246,37 @@ public class MainActivity extends Activity implements CameraPanel.Listener {
         panels[panel].setCamera(c);
     }
 
-    /** Full screen for one camera; again to get both back. */
+    /** Waiting time for the camera's crossing. */
+    @Override
+    public void onWaitRequested(CameraPanel panel) {
+        Camera c = panel.getCamera();
+        if (c == null || !c.hasWait()) return;
+        Intent i = new Intent(this, WaitActivity.class);
+        i.putExtra(WaitActivity.EXTRA_URL, c.wait);
+        i.putExtra(WaitActivity.EXTRA_TITLE, c.crossing);
+        startActivity(i);
+    }
+
+    /** Tap on the picture: choose waiting time or another camera. */
+    @Override
+    public void onPictureTapped(final CameraPanel panel) {
+        Camera c = panel.getCamera();
+        if (c == null || !c.hasWait()) {
+            onPickRequested(panel);
+            return;
+        }
+        new AlertDialog.Builder(this)
+                .setTitle(c.crossing)
+                .setItems(new String[]{"\u23F1  \u010cekanje na granici", "\uD83D\uDCF7  Promeni kameru"},
+                        (d, which) -> {
+                            if (which == 0) onWaitRequested(panel);
+                            else onPickRequested(panel);
+                        })
+                .setNegativeButton("Otka\u017ei", null)
+                .show();
+    }
+
+    /** Full screen for one camera (the round button on the picture); again to get both back. */
     @Override
     public void onFullScreenRequested(CameraPanel panel) {
         if (fullScreenPanel == null) {
@@ -353,7 +385,7 @@ public class MainActivity extends Activity implements CameraPanel.Listener {
                         return;
                     }
                     Camera c = new Camera("custom-" + System.currentTimeMillis(), "", "", n, "",
-                            Camera.guessType(u), u, "", "moja kamera", 30, 0, true);
+                            Camera.guessType(u), u, "", "moja kamera", 30, 0, "", true);
                     repo.addCustom(c);
                     dialog.dismiss();
                     askWhereToShow(c);
@@ -427,7 +459,9 @@ public class MainActivity extends Activity implements CameraPanel.Listener {
                         + "Kako se koristi:\n"
                         + "• Set 1 / 2 / 3: svaki set pamti svoje dve kamere.\n"
                         + "• Drži prst na setu da mu promeniš naziv.\n"
-                        + "• Dodirni sliku za ceo ekran, dodirni ponovo za obe kamere.\n"
+                        + "\u2022 Dodirni sliku: \u010dekanje na granici ili druga kamera.\n"
+                        + "\u2022 Okruglo dugme \u26F6 na slici: ceo ekran.\n"
+                        + "\u2022 \u010cekanje: BorderAlarm.com (prijave putnika i procena).\n"
                         + "• Makedonske kamere kasne oko 1–2 minuta, a slike iz BiH "
                         + "se osvežavaju jednom u minutu.")
                 .setPositiveButton("U redu", null)

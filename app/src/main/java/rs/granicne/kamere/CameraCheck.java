@@ -66,6 +66,7 @@ final class CameraCheck {
 
     /** Downloads a little of the camera and decides whether it is alive. */
     static boolean check(Camera c) {
+        if (c.isWaitOnly()) return true; // nothing to check, it is only a link
         HttpURLConnection conn = null;
         try {
             conn = (HttpURLConnection) new URL(c.url).openConnection();

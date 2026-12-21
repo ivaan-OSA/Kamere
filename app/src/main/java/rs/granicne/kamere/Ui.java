@@ -47,6 +47,45 @@ final class Ui {
         return t;
     }
 
+    /**
+     * Keeps the screen's content clear of Android's status bar (top) and navigation bar (bottom).
+     * Android 15 draws apps under those bars, so without this the top line was covered.
+     */
+    @SuppressWarnings("deprecation")
+    static void keepClearOfSystemBars(android.view.View root) {
+        root.setOnApplyWindowInsetsListener((v, insets) -> {
+            int l, t, r, b;
+            if (android.os.Build.VERSION.SDK_INT >= 30) {
+                android.graphics.Insets i = insets.getInsets(
+                        android.view.WindowInsets.Type.systemBars()
+                                | android.view.WindowInsets.Type.displayCutout());
+                l = i.left;
+                t = i.top;
+                r = i.right;
+                b = i.bottom;
+            } else {
+                l = insets.getSystemWindowInsetLeft();
+                t = insets.getSystemWindowInsetTop();
+                r = insets.getSystemWindowInsetRight();
+                b = insets.getSystemWindowInsetBottom();
+            }
+            v.setPadding(l, t, r, b);
+            return insets;
+        });
+        root.requestApplyInsets();
+    }
+
+    /** A web view that keeps links inside the app. */
+    @android.annotation.SuppressLint("SetJavaScriptEnabled")
+    static android.webkit.WebView webView(Context c) {
+        android.webkit.WebView w = new android.webkit.WebView(c);
+        w.getSettings().setJavaScriptEnabled(true);
+        w.getSettings().setDomStorageEnabled(true);
+        w.setWebViewClient(new android.webkit.WebViewClient());
+        w.setBackgroundColor(Color.WHITE);
+        return w;
+    }
+
     /** A pill-shaped clickable label. */
     static TextView pill(Context c, String s, int fill, int textColor) {
         TextView t = text(c, s, 15, textColor, true);
