@@ -154,6 +154,7 @@ public final class CameraRepository {
         conn.setReadTimeout(15000);
         conn.setUseCaches(false);
         conn.setRequestProperty("Cache-Control", "no-cache");
+        conn.setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android) GranicneKamere/1.0");
         try {
             if (conn.getResponseCode() != 200) {
                 throw new IOException("HTTP " + conn.getResponseCode());

@@ -75,17 +75,6 @@ final class Ui {
         root.requestApplyInsets();
     }
 
-    /** A web view that keeps links inside the app. */
-    @android.annotation.SuppressLint("SetJavaScriptEnabled")
-    static android.webkit.WebView webView(Context c) {
-        android.webkit.WebView w = new android.webkit.WebView(c);
-        w.getSettings().setJavaScriptEnabled(true);
-        w.getSettings().setDomStorageEnabled(true);
-        w.setWebViewClient(new android.webkit.WebViewClient());
-        w.setBackgroundColor(Color.WHITE);
-        return w;
-    }
-
     /** A pill-shaped clickable label. */
     static TextView pill(Context c, String s, int fill, int textColor) {
         TextView t = text(c, s, 15, textColor, true);

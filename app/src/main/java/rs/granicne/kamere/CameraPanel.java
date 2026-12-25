@@ -53,7 +53,7 @@ public final class CameraPanel extends LinearLayout {
     private final TextView fullBtn;
     private final TextView waitBtn;
     private final FrameLayout content;
-    private android.webkit.WebView waitView; // shown for crossings without a camera
+    private WaitView waitView; // shown for crossings without a camera
     private View tapLayer;
     private final PlayerView playerView;
     private final ImageView imageView;
@@ -231,13 +231,13 @@ public final class CameraPanel extends LinearLayout {
             showStatus("Dodirni „Promeni“ da izabereš kameru");
             return;
         }
-        // The page with the waiting time must get the finger itself (scrolling, reporting).
+        // The waiting time must get the finger itself (scrolling, link to the site).
         tapLayer.setVisibility(camera.isWaitOnly() ? View.GONE : View.VISIBLE);
         if (camera.isWaitOnly()) {
             playerView.setVisibility(View.GONE);
             imageView.setVisibility(View.GONE);
             showStatus(null);
-            showWaitPage(camera.wait);
+            showWait();
             return;
         }
         if (camera.isImage()) {
@@ -263,16 +263,17 @@ public final class CameraPanel extends LinearLayout {
         imageView.setImageDrawable(null);
         if (waitView != null) {
             content.removeView(waitView);
-            waitView.destroy();
+            waitView.stop();
             waitView = null;
         }
     }
 
-    /** No camera at this crossing: the card shows the waiting-time page instead. */
-    private void showWaitPage(String url) {
-        waitView = Ui.webView(getContext());
+    /** No camera at this crossing: the card shows the waiting time instead. */
+    private void showWait() {
+        waitView = new WaitView(getContext());
+        waitView.setPadding(0, 0, Ui.dp(getContext(), 56), 0); // room for the round buttons
         content.addView(waitView, 0, matchParent()); // under the round buttons
-        waitView.loadUrl(url);
+        waitView.show(camera);
     }
 
     // ---------- live video (HLS / MP4) ----------

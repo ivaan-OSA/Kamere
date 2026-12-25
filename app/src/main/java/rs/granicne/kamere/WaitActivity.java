@@ -4,17 +4,16 @@ import android.app.Activity;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.view.Gravity;
-import android.webkit.WebView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 
-/** Waiting time at a crossing: the BorderAlarm page for it, inside the app. */
+/** Waiting time at a crossing: the figure for each direction, with a link to the site it comes from. */
 public class WaitActivity extends Activity {
 
-    static final String EXTRA_URL = "url";
-    static final String EXTRA_TITLE = "title";
+    static final String EXTRA_CAMERA = "camera";
 
-    private WebView web;
+    private WaitView wait;
+    private Camera camera;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -37,41 +36,32 @@ public class WaitActivity extends Activity {
         back.setOnClickListener(v -> finish());
         bar.addView(back);
 
-        String title = getIntent().getStringExtra(EXTRA_TITLE);
-        TextView t = Ui.text(this, "\u23F1 \u010cekanje" + (title == null ? "" : ": " + title), 18, Ui.TEXT, true);
+        camera = new CameraRepository(this).findById(getIntent().getStringExtra(EXTRA_CAMERA));
+        TextView t = Ui.text(this, "\u23F1 \u010cekanje" + (camera == null ? "" : ": " + camera.crossing), 18, Ui.TEXT, true);
         t.setSingleLine(true);
         t.setEllipsize(TextUtils.TruncateAt.END);
         bar.addView(t, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
 
         TextView reload = Ui.text(this, "\u21BB", 22, Ui.TEXT, true);
         reload.setPadding(Ui.dp(this, 12), 0, Ui.dp(this, 4), 0);
-        reload.setOnClickListener(v -> web.reload());
+        reload.setOnClickListener(v -> wait.reload());
         bar.addView(reload);
 
-        TextView note = Ui.text(this, "Podaci: BorderAlarm.com (prijave putnika i procena)", 12, Ui.TEXT_DIM, false);
-        note.setPadding(Ui.dp(this, 16), 0, Ui.dp(this, 16), Ui.dp(this, 6));
-        root.addView(note);
-
-        web = Ui.webView(this);
-        root.addView(web, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        wait = new WaitView(this);
+        root.addView(wait, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
         setContentView(root);
 
-        String url = getIntent().getStringExtra(EXTRA_URL);
-        if (url != null) web.loadUrl(url);
     }
 
     @Override
-    public void onBackPressed() {
-        if (web != null && web.canGoBack()) {
-            web.goBack();
-        } else {
-            super.onBackPressed();
-        }
+    protected void onStart() {
+        super.onStart();
+        if (camera != null) wait.show(camera);
     }
 
     @Override
-    protected void onDestroy() {
-        if (web != null) web.destroy();
-        super.onDestroy();
+    protected void onStop() {
+        wait.stop();
+        super.onStop();
     }
 }

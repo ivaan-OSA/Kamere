@@ -1,6 +1,6 @@
 {
- "version": 3,
- "checked": "2026-12-21",
+ "version": 4,
+ "checked": "2026-12-25",
  "cameras": [
   {
    "id": "rs-horgos-ulaz",
@@ -12,7 +12,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Horgos/horgos1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/roszke-horgos/"
+   "wait": "https://borderalarm.com/bottlenecks/roszke-horgos/",
+   "waitBb": "https://balkanborders.com/sr/borders/horgos-roszke/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/roszke-horgos/",
+    "HU": "https://borderalarm.com/bottlenecks/horgos-roszke/"
+   }
   },
   {
    "id": "rs-horgos-izlaz",
@@ -24,7 +29,12 @@
    "url": "https://kamere.amss.org.rs/horgos2/horgos2.m3u8",
    "source": "AMSS / MUP Srbije",
    "referer": "https://kamere.amss.org.rs/",
-   "wait": "https://borderalarm.com/bottlenecks/horgos-roszke/"
+   "wait": "https://borderalarm.com/bottlenecks/horgos-roszke/",
+   "waitBb": "https://balkanborders.com/sr/borders/horgos-roszke/",
+   "waitBa": {
+    "HU": "https://borderalarm.com/bottlenecks/horgos-roszke/",
+    "RS": "https://borderalarm.com/bottlenecks/roszke-horgos/"
+   }
   },
   {
    "id": "rs-kelebija-ulaz",
@@ -36,7 +46,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Kelebija/kelebija1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/tompa-kelebija/"
+   "wait": "https://borderalarm.com/bottlenecks/tompa-kelebija/",
+   "waitBb": "https://balkanborders.com/sr/borders/kelebija-tompa/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/tompa-kelebija/",
+    "HU": "https://borderalarm.com/bottlenecks/kelebija-tompa/"
+   }
   },
   {
    "id": "rs-kelebija-izlaz",
@@ -48,7 +63,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Kelebija/kelebija2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/kelebija-tompa/"
+   "wait": "https://borderalarm.com/bottlenecks/kelebija-tompa/",
+   "waitBb": "https://balkanborders.com/sr/borders/kelebija-tompa/",
+   "waitBa": {
+    "HU": "https://borderalarm.com/bottlenecks/kelebija-tompa/",
+    "RS": "https://borderalarm.com/bottlenecks/tompa-kelebija/"
+   }
   },
   {
    "id": "rs-djala-ulaz",
@@ -60,7 +80,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Djala/djala1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/tiszasziget-dala/"
+   "wait": "https://borderalarm.com/bottlenecks/tiszasziget-dala/",
+   "waitBb": "https://balkanborders.com/sr/borders/djala/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/tiszasziget-dala/",
+    "HU": "https://borderalarm.com/bottlenecks/dala-tiszasziget/"
+   }
   },
   {
    "id": "rs-djala-izlaz",
@@ -72,7 +97,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Djala/djala2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/dala-tiszasziget/"
+   "wait": "https://borderalarm.com/bottlenecks/dala-tiszasziget/",
+   "waitBb": "https://balkanborders.com/sr/borders/djala/",
+   "waitBa": {
+    "HU": "https://borderalarm.com/bottlenecks/dala-tiszasziget/",
+    "RS": "https://borderalarm.com/bottlenecks/tiszasziget-dala/"
+   }
   },
   {
    "id": "rs-batrovci-ulaz",
@@ -84,7 +114,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Batrovci/batrovci2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/"
+   "wait": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/",
+   "waitBb": "https://balkanborders.com/sr/borders/bajakovo-batrovci/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/",
+    "HR": "https://borderalarm.com/bottlenecks/batrovci-bajakovo/"
+   }
   },
   {
    "id": "rs-batrovci-izlaz",
@@ -96,7 +131,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Batrovci/batrovci1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/batrovci-bajakovo/"
+   "wait": "https://borderalarm.com/bottlenecks/batrovci-bajakovo/",
+   "waitBb": "https://balkanborders.com/sr/borders/bajakovo-batrovci/",
+   "waitBa": {
+    "HR": "https://borderalarm.com/bottlenecks/batrovci-bajakovo/",
+    "RS": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/"
+   }
   },
   {
    "id": "rs-sid-ulaz",
@@ -108,7 +148,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Sid/sid1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/tovarnik-sid/"
+   "wait": "https://borderalarm.com/bottlenecks/tovarnik-sid/",
+   "waitBb": "https://balkanborders.com/sr/borders/tovarnik-sid/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/tovarnik-sid/",
+    "HR": "https://borderalarm.com/bottlenecks/sid-tovarnik/"
+   }
   },
   {
    "id": "rs-sid-izlaz",
@@ -120,7 +165,84 @@
    "url": "https://kamere.mup.gov.rs:4443/Sid/sid2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/sid-tovarnik/"
+   "wait": "https://borderalarm.com/bottlenecks/sid-tovarnik/",
+   "waitBb": "https://balkanborders.com/sr/borders/tovarnik-sid/",
+   "waitBa": {
+    "HR": "https://borderalarm.com/bottlenecks/sid-tovarnik/",
+    "RS": "https://borderalarm.com/bottlenecks/tovarnik-sid/"
+   }
+  },
+  {
+   "id": "wait-batina",
+   "country": "RS",
+   "neighbor": "HR",
+   "crossing": "Bezdan / Batina",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/batina/",
+   "wait": "https://balkanborders.com/sr/borders/batina/",
+   "waitBb": "https://balkanborders.com/sr/borders/batina/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-erdut-rs",
+   "country": "RS",
+   "neighbor": "HR",
+   "crossing": "Bogojevo / Erdut",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/erdut/",
+   "wait": "https://balkanborders.com/sr/borders/erdut/",
+   "waitBb": "https://balkanborders.com/sr/borders/erdut/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-ilok-rs",
+   "country": "RS",
+   "neighbor": "HR",
+   "crossing": "Bačka Palanka / Ilok",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/ilok/",
+   "wait": "https://balkanborders.com/sr/borders/ilok/",
+   "waitBb": "https://balkanborders.com/sr/borders/ilok/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-nestin",
+   "country": "RS",
+   "neighbor": "HR",
+   "crossing": "Neštin / Ilok 2",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/nestin/",
+   "wait": "https://balkanborders.com/sr/borders/nestin/",
+   "waitBb": "https://balkanborders.com/sr/borders/nestin/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-principovac",
+   "country": "RS",
+   "neighbor": "HR",
+   "crossing": "Sot / Principovac",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/principovac/",
+   "wait": "https://balkanborders.com/sr/borders/principovac/",
+   "waitBb": "https://balkanborders.com/sr/borders/principovac/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-principovac-ii",
+   "country": "RS",
+   "neighbor": "HR",
+   "crossing": "Ljuba / Principovac 2",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/principovac-ii/",
+   "wait": "https://balkanborders.com/sr/borders/principovac-ii/",
+   "waitBb": "https://balkanborders.com/sr/borders/principovac-ii/",
+   "source": "Balkan Borders"
   },
   {
    "id": "rs-vatin-ulaz",
@@ -132,7 +254,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Vatin/vatin1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/moravita-vatin/"
+   "wait": "https://borderalarm.com/bottlenecks/moravita-vatin/",
+   "waitBb": "https://balkanborders.com/sr/borders/vatin-moravita/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/moravita-vatin/",
+    "RO": "https://borderalarm.com/bottlenecks/vatin-moravita/"
+   }
   },
   {
    "id": "rs-vatin-izlaz",
@@ -144,7 +271,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Vatin/vatin2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/vatin-moravita/"
+   "wait": "https://borderalarm.com/bottlenecks/vatin-moravita/",
+   "waitBb": "https://balkanborders.com/sr/borders/vatin-moravita/",
+   "waitBa": {
+    "RO": "https://borderalarm.com/bottlenecks/vatin-moravita/",
+    "RS": "https://borderalarm.com/bottlenecks/moravita-vatin/"
+   }
   },
   {
    "id": "rs-gradina-ulaz",
@@ -156,7 +288,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Gradina/gradina1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/kalotina-dragina/"
+   "wait": "https://borderalarm.com/bottlenecks/kalotina-dragina/",
+   "waitBb": "https://balkanborders.com/sr/borders/gradina-kalotina/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/kalotina-dragina/",
+    "BG": "https://borderalarm.com/bottlenecks/dragina-kalotina/"
+   }
   },
   {
    "id": "rs-gradina-izlaz",
@@ -168,7 +305,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Gradina/gradina2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/dragina-kalotina/"
+   "wait": "https://borderalarm.com/bottlenecks/dragina-kalotina/",
+   "waitBb": "https://balkanborders.com/sr/borders/gradina-kalotina/",
+   "waitBa": {
+    "BG": "https://borderalarm.com/bottlenecks/dragina-kalotina/",
+    "RS": "https://borderalarm.com/bottlenecks/kalotina-dragina/"
+   }
   },
   {
    "id": "rs-vrskacuka-ulaz",
@@ -180,7 +322,12 @@
    "url": "https://kamere.mup.gov.rs:4443/VrskaCuka/vrskacuka1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/vrashka-chuka-bg-vrska-cuka-srb/"
+   "wait": "https://borderalarm.com/bottlenecks/vrashka-chuka-bg-vrska-cuka-srb/",
+   "waitBb": "https://balkanborders.com/sr/borders/vrska-cuka/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/vrashka-chuka-bg-vrska-cuka-srb/",
+    "BG": "https://borderalarm.com/bottlenecks/vrska-cuka-srb-vrashka-chuka-bg/"
+   }
   },
   {
    "id": "rs-vrskacuka-izlaz",
@@ -192,7 +339,12 @@
    "url": "https://kamere.mup.gov.rs:4443/VrskaCuka/vrskacuka2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/vrska-cuka-srb-vrashka-chuka-bg/"
+   "wait": "https://borderalarm.com/bottlenecks/vrska-cuka-srb-vrashka-chuka-bg/",
+   "waitBb": "https://balkanborders.com/sr/borders/vrska-cuka/",
+   "waitBa": {
+    "BG": "https://borderalarm.com/bottlenecks/vrska-cuka-srb-vrashka-chuka-bg/",
+    "RS": "https://borderalarm.com/bottlenecks/vrashka-chuka-bg-vrska-cuka-srb/"
+   }
   },
   {
    "id": "rs-presevo-ulaz",
@@ -204,7 +356,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Presevo/presevo1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/tabanovce-presevo/"
+   "wait": "https://borderalarm.com/bottlenecks/tabanovce-presevo/",
+   "waitBb": "https://balkanborders.com/sr/borders/tabanovce-presevo/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/tabanovce-presevo/",
+    "MK": "https://borderalarm.com/bottlenecks/presevo-tabanovce/"
+   }
   },
   {
    "id": "rs-presevo-izlaz",
@@ -216,7 +373,24 @@
    "url": "https://kamere.mup.gov.rs:4443/Presevo/presevo2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/presevo-tabanovce/"
+   "wait": "https://borderalarm.com/bottlenecks/presevo-tabanovce/",
+   "waitBb": "https://balkanborders.com/sr/borders/tabanovce-presevo/",
+   "waitBa": {
+    "MK": "https://borderalarm.com/bottlenecks/presevo-tabanovce/",
+    "RS": "https://borderalarm.com/bottlenecks/tabanovce-presevo/"
+   }
+  },
+  {
+   "id": "wait-prohor-pcinjski",
+   "country": "RS",
+   "neighbor": "MK",
+   "crossing": "Prohor Pčinjski / Pelince",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/prohor-pcinjski/",
+   "wait": "https://balkanborders.com/sr/borders/prohor-pcinjski/",
+   "waitBb": "https://balkanborders.com/sr/borders/prohor-pcinjski/",
+   "source": "Balkan Borders"
   },
   {
    "id": "rs-sremskaraca-ulaz",
@@ -228,7 +402,12 @@
    "url": "https://kamere.mup.gov.rs:4443/SremskaRaca/sremskaraca1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/"
+   "wait": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/",
+   "waitBb": "https://balkanborders.com/sr/borders/sremska-raca/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/",
+    "BA": "https://borderalarm.com/bottlenecks/sremska-raca-bosanska-raca/"
+   }
   },
   {
    "id": "rs-sremskaraca-izlaz",
@@ -240,7 +419,12 @@
    "url": "https://kamere.mup.gov.rs:4443/SremskaRaca/sremskaraca2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/sremska-raca-bosanska-raca/"
+   "wait": "https://borderalarm.com/bottlenecks/sremska-raca-bosanska-raca/",
+   "waitBb": "https://balkanborders.com/sr/borders/sremska-raca/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/sremska-raca-bosanska-raca/",
+    "RS": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/"
+   }
   },
   {
    "id": "rs-malizvornik-ulaz",
@@ -251,7 +435,9 @@
    "type": "hls",
    "url": "https://kamere.mup.gov.rs:4443/MaliZvornik/malizvornik1.m3u8",
    "source": "MUP Srbije",
-   "referer": "https://kamere.mup.gov.rs:4443/"
+   "referer": "https://kamere.mup.gov.rs:4443/",
+   "waitBb": "https://balkanborders.com/sr/borders/mali-zvornik/",
+   "wait": "https://balkanborders.com/sr/borders/mali-zvornik/"
   },
   {
    "id": "rs-malizvornik-izlaz",
@@ -262,7 +448,9 @@
    "type": "hls",
    "url": "https://kamere.mup.gov.rs:4443/MaliZvornik/malizvornik2.m3u8",
    "source": "MUP Srbije",
-   "referer": "https://kamere.mup.gov.rs:4443/"
+   "referer": "https://kamere.mup.gov.rs:4443/",
+   "waitBb": "https://balkanborders.com/sr/borders/mali-zvornik/",
+   "wait": "https://balkanborders.com/sr/borders/mali-zvornik/"
   },
   {
    "id": "rs-trbusnica-ulaz",
@@ -274,7 +462,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Trbusnica/trbusnica1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/sepak-trbusnica/"
+   "wait": "https://borderalarm.com/bottlenecks/sepak-trbusnica/",
+   "waitBb": "https://balkanborders.com/sr/borders/trbusnica/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/sepak-trbusnica/",
+    "BA": "https://borderalarm.com/bottlenecks/trbusnica-sepak/"
+   }
   },
   {
    "id": "rs-trbusnica-izlaz",
@@ -286,7 +479,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Trbusnica/trbusnica2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/trbusnica-sepak/"
+   "wait": "https://borderalarm.com/bottlenecks/trbusnica-sepak/",
+   "waitBb": "https://balkanborders.com/sr/borders/trbusnica/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/trbusnica-sepak/",
+    "RS": "https://borderalarm.com/bottlenecks/sepak-trbusnica/"
+   }
   },
   {
    "id": "rs-kotroman-ulaz",
@@ -298,7 +496,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Kotroman/kotroman2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/vardiste-kotroman/"
+   "wait": "https://borderalarm.com/bottlenecks/vardiste-kotroman/",
+   "waitBb": "https://balkanborders.com/sr/borders/kotroman/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/vardiste-kotroman/",
+    "BA": "https://borderalarm.com/bottlenecks/kotroman-vardiste/"
+   }
   },
   {
    "id": "rs-kotroman-izlaz",
@@ -310,7 +513,60 @@
    "url": "https://kamere.mup.gov.rs:4443/Kotroman/kotroman1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/kotroman-vardiste/"
+   "wait": "https://borderalarm.com/bottlenecks/kotroman-vardiste/",
+   "waitBb": "https://balkanborders.com/sr/borders/kotroman/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/kotroman-vardiste/",
+    "RS": "https://borderalarm.com/bottlenecks/vardiste-kotroman/"
+   }
+  },
+  {
+   "id": "wait-badovinci",
+   "country": "RS",
+   "neighbor": "BA",
+   "crossing": "Badovinci / Pavlovića most",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/badovinci/",
+   "wait": "https://balkanborders.com/sr/borders/badovinci/",
+   "waitBb": "https://balkanborders.com/sr/borders/badovinci/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-ljubovija",
+   "country": "RS",
+   "neighbor": "BA",
+   "crossing": "Ljubovija / Bratunac",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/ljubovija/",
+   "wait": "https://balkanborders.com/sr/borders/ljubovija/",
+   "waitBb": "https://balkanborders.com/sr/borders/ljubovija/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-bajina-basta",
+   "country": "RS",
+   "neighbor": "BA",
+   "crossing": "Bajina Bašta / Skelani",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/bajina-basta/",
+   "wait": "https://balkanborders.com/sr/borders/bajina-basta/",
+   "waitBb": "https://balkanborders.com/sr/borders/bajina-basta/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-uvac",
+   "country": "RS",
+   "neighbor": "BA",
+   "crossing": "Uvac",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/uvac/",
+   "wait": "https://balkanborders.com/sr/borders/uvac/",
+   "waitBb": "https://balkanborders.com/sr/borders/uvac/",
+   "source": "Balkan Borders"
   },
   {
    "id": "rs-gostun-ulaz",
@@ -322,7 +578,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Gostun/gostun1.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/dobrakovo-gostun/"
+   "wait": "https://borderalarm.com/bottlenecks/dobrakovo-gostun/",
+   "waitBb": "https://balkanborders.com/sr/borders/gostun-dobrakovo/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/dobrakovo-gostun/",
+    "ME": "https://borderalarm.com/bottlenecks/gostun-dobrakovo/"
+   }
   },
   {
    "id": "rs-gostun-izlaz",
@@ -334,7 +595,12 @@
    "url": "https://kamere.mup.gov.rs:4443/Gostun/gostun2.m3u8",
    "source": "MUP Srbije",
    "referer": "https://kamere.mup.gov.rs:4443/",
-   "wait": "https://borderalarm.com/bottlenecks/gostun-dobrakovo/"
+   "wait": "https://borderalarm.com/bottlenecks/gostun-dobrakovo/",
+   "waitBb": "https://balkanborders.com/sr/borders/gostun-dobrakovo/",
+   "waitBa": {
+    "ME": "https://borderalarm.com/bottlenecks/gostun-dobrakovo/",
+    "RS": "https://borderalarm.com/bottlenecks/dobrakovo-gostun/"
+   }
   },
   {
    "id": "rs-spiljani-ulaz",
@@ -345,7 +611,9 @@
    "type": "hls",
    "url": "https://kamere.mup.gov.rs:4443/Spiljani/spiljani1.m3u8",
    "source": "MUP Srbije",
-   "referer": "https://kamere.mup.gov.rs:4443/"
+   "referer": "https://kamere.mup.gov.rs:4443/",
+   "waitBb": "https://balkanborders.com/sr/borders/spiljani/",
+   "wait": "https://balkanborders.com/sr/borders/spiljani/"
   },
   {
    "id": "rs-spiljani-izlaz",
@@ -356,7 +624,21 @@
    "type": "hls",
    "url": "https://kamere.mup.gov.rs:4443/Spiljani/spiljani2.m3u8",
    "source": "MUP Srbije",
-   "referer": "https://kamere.mup.gov.rs:4443/"
+   "referer": "https://kamere.mup.gov.rs:4443/",
+   "waitBb": "https://balkanborders.com/sr/borders/spiljani/",
+   "wait": "https://balkanborders.com/sr/borders/spiljani/"
+  },
+  {
+   "id": "wait-jabuka",
+   "country": "RS",
+   "neighbor": "ME",
+   "crossing": "Jabuka / Ranče",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/jabuka/",
+   "wait": "https://balkanborders.com/sr/borders/jabuka/",
+   "waitBb": "https://balkanborders.com/sr/borders/jabuka/",
+   "source": "Balkan Borders"
   },
   {
    "id": "ba-gr01-ulaz",
@@ -370,7 +652,11 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/"
+   "wait": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/",
+    "HR": "https://borderalarm.com/bottlenecks/bosanska-gradiska-stara-gradiska/"
+   }
   },
   {
    "id": "ba-gr01-izlaz",
@@ -384,7 +670,11 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/bosanska-gradiska-stara-gradiska/"
+   "wait": "https://borderalarm.com/bottlenecks/bosanska-gradiska-stara-gradiska/",
+   "waitBa": {
+    "HR": "https://borderalarm.com/bottlenecks/bosanska-gradiska-stara-gradiska/",
+    "BA": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/"
+   }
   },
   {
    "id": "ba-br04-ulaz",
@@ -398,7 +688,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/slavonski-brod-bosanski-brod/"
+   "wait": "https://borderalarm.com/bottlenecks/slavonski-brod-bosanski-brod/",
+   "waitBb": "https://balkanborders.com/sr/borders/slavonski-brod-bosanski-brod/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/slavonski-brod-bosanski-brod/",
+    "HR": "https://borderalarm.com/bottlenecks/bosanski-brod-slavonski-brod/"
+   }
   },
   {
    "id": "ba-br04-izlaz",
@@ -412,7 +707,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/bosanski-brod-slavonski-brod/"
+   "wait": "https://borderalarm.com/bottlenecks/bosanski-brod-slavonski-brod/",
+   "waitBb": "https://balkanborders.com/sr/borders/slavonski-brod-bosanski-brod/",
+   "waitBa": {
+    "HR": "https://borderalarm.com/bottlenecks/bosanski-brod-slavonski-brod/",
+    "BA": "https://borderalarm.com/bottlenecks/slavonski-brod-bosanski-brod/"
+   }
   },
   {
    "id": "ba-kd09-ulaz",
@@ -425,7 +725,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/hrvatska-dubica-bosanska-dubica/",
+   "wait": "https://balkanborders.com/sr/borders/hrvatska-dubica-bosanska-dubica/"
   },
   {
    "id": "ba-kd09-izlaz",
@@ -438,7 +740,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/hrvatska-dubica-bosanska-dubica/",
+   "wait": "https://balkanborders.com/sr/borders/hrvatska-dubica-bosanska-dubica/"
   },
   {
    "id": "ba-ng10-ulaz",
@@ -451,7 +755,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/dvor-bosanski-novi/",
+   "wait": "https://balkanborders.com/sr/borders/dvor-bosanski-novi/"
   },
   {
    "id": "ba-ng10-izlaz",
@@ -464,7 +770,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/dvor-bosanski-novi/",
+   "wait": "https://balkanborders.com/sr/borders/dvor-bosanski-novi/"
   },
   {
    "id": "ba-ko11-ulaz",
@@ -477,7 +785,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/hrvatska-kostajnica/",
+   "wait": "https://balkanborders.com/sr/borders/hrvatska-kostajnica/"
   },
   {
    "id": "ba-ko11-izlaz",
@@ -490,7 +800,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/hrvatska-kostajnica/",
+   "wait": "https://balkanborders.com/sr/borders/hrvatska-kostajnica/"
   },
   {
    "id": "ba-kl12-ulaz",
@@ -504,7 +816,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/ilino-brdo-klobuk/"
+   "wait": "https://borderalarm.com/bottlenecks/ilino-brdo-klobuk/",
+   "waitBb": "https://balkanborders.com/sr/borders/ilino-brdo-klobuk/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/ilino-brdo-klobuk/",
+    "ME": "https://borderalarm.com/bottlenecks/klobuk-ilino-brdo/"
+   }
   },
   {
    "id": "ba-kl12-izlaz",
@@ -518,7 +835,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/klobuk-ilino-brdo/"
+   "wait": "https://borderalarm.com/bottlenecks/klobuk-ilino-brdo/",
+   "waitBb": "https://balkanborders.com/sr/borders/ilino-brdo-klobuk/",
+   "waitBa": {
+    "ME": "https://borderalarm.com/bottlenecks/klobuk-ilino-brdo/",
+    "BA": "https://borderalarm.com/bottlenecks/ilino-brdo-klobuk/"
+   }
   },
   {
    "id": "ba-sv14-ulaz",
@@ -532,7 +854,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/svilaj-svilaj/"
+   "wait": "https://borderalarm.com/bottlenecks/svilaj-svilaj/",
+   "waitBb": "https://balkanborders.com/sr/borders/svilaj/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/svilaj-svilaj/",
+    "HR": "https://borderalarm.com/bottlenecks/svilaj-bh-svilaj-cro/"
+   }
   },
   {
    "id": "ba-sv14-izlaz",
@@ -546,7 +873,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/svilaj-bh-svilaj-cro/"
+   "wait": "https://borderalarm.com/bottlenecks/svilaj-bh-svilaj-cro/",
+   "waitBb": "https://balkanborders.com/sr/borders/svilaj/",
+   "waitBa": {
+    "HR": "https://borderalarm.com/bottlenecks/svilaj-bh-svilaj-cro/",
+    "BA": "https://borderalarm.com/bottlenecks/svilaj-svilaj/"
+   }
   },
   {
    "id": "ba-sa15-ulaz",
@@ -559,7 +891,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/slavonski-samac/",
+   "wait": "https://balkanborders.com/sr/borders/slavonski-samac/"
   },
   {
    "id": "ba-sa15-izlaz",
@@ -572,7 +906,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/slavonski-samac/",
+   "wait": "https://balkanborders.com/sr/borders/slavonski-samac/"
   },
   {
    "id": "ba-ra02-ulaz",
@@ -586,7 +922,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/sremska-raca-bosanska-raca/"
+   "wait": "https://borderalarm.com/bottlenecks/sremska-raca-bosanska-raca/",
+   "waitBb": "https://balkanborders.com/sr/borders/sremska-raca/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/sremska-raca-bosanska-raca/",
+    "RS": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/"
+   }
   },
   {
    "id": "ba-ra02-izlaz",
@@ -600,7 +941,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/"
+   "wait": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/",
+   "waitBb": "https://balkanborders.com/sr/borders/sremska-raca/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/",
+    "BA": "https://borderalarm.com/bottlenecks/sremska-raca-bosanska-raca/"
+   }
   },
   {
    "id": "ba-pm05-ulaz",
@@ -613,7 +959,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/badovinci/",
+   "wait": "https://balkanborders.com/sr/borders/badovinci/"
   },
   {
    "id": "ba-pm05-izlaz",
@@ -626,7 +974,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/badovinci/",
+   "wait": "https://balkanborders.com/sr/borders/badovinci/"
   },
   {
    "id": "ba-sp06-ulaz",
@@ -640,7 +990,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/trbusnica-sepak/"
+   "wait": "https://borderalarm.com/bottlenecks/trbusnica-sepak/",
+   "waitBb": "https://balkanborders.com/sr/borders/trbusnica/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/trbusnica-sepak/",
+    "RS": "https://borderalarm.com/bottlenecks/sepak-trbusnica/"
+   }
   },
   {
    "id": "ba-sp06-izlaz",
@@ -654,7 +1009,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/sepak-trbusnica/"
+   "wait": "https://borderalarm.com/bottlenecks/sepak-trbusnica/",
+   "waitBb": "https://balkanborders.com/sr/borders/trbusnica/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/sepak-trbusnica/",
+    "BA": "https://borderalarm.com/bottlenecks/trbusnica-sepak/"
+   }
   },
   {
    "id": "ba-ka07-ulaz",
@@ -667,7 +1027,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/mali-zvornik/",
+   "wait": "https://balkanborders.com/sr/borders/mali-zvornik/"
   },
   {
    "id": "ba-ka07-izlaz",
@@ -680,7 +1042,9 @@
    "source": "AMSRS",
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
-   "deadSize": 35694
+   "deadSize": 35694,
+   "waitBb": "https://balkanborders.com/sr/borders/mali-zvornik/",
+   "wait": "https://balkanborders.com/sr/borders/mali-zvornik/"
   },
   {
    "id": "ba-va16-ulaz",
@@ -694,7 +1058,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/kotroman-vardiste/"
+   "wait": "https://borderalarm.com/bottlenecks/kotroman-vardiste/",
+   "waitBb": "https://balkanborders.com/sr/borders/kotroman/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/kotroman-vardiste/",
+    "RS": "https://borderalarm.com/bottlenecks/vardiste-kotroman/"
+   }
   },
   {
    "id": "ba-va16-izlaz",
@@ -708,7 +1077,12 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/vardiste-kotroman/"
+   "wait": "https://borderalarm.com/bottlenecks/vardiste-kotroman/",
+   "waitBb": "https://balkanborders.com/sr/borders/kotroman/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/vardiste-kotroman/",
+    "BA": "https://borderalarm.com/bottlenecks/kotroman-vardiste/"
+   }
   },
   {
    "id": "ba-hum-izlaz",
@@ -722,7 +1096,11 @@
    "referer": "https://gp.satwork.net/",
    "refresh": 60,
    "deadSize": 35694,
-   "wait": "https://borderalarm.com/bottlenecks/hum-scepan-polje/"
+   "wait": "https://borderalarm.com/bottlenecks/hum-scepan-polje/",
+   "waitBa": {
+    "ME": "https://borderalarm.com/bottlenecks/hum-scepan-polje/",
+    "BA": "https://borderalarm.com/bottlenecks/scepan-polje-hum/"
+   }
   },
   {
    "id": "ba-orasje",
@@ -734,7 +1112,11 @@
    "url": "https://video-nadzor.bihamk.ba/videosurveillence/ORASJE.jpg",
    "source": "BIHAMK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/orasje-zupanja/"
+   "wait": "https://borderalarm.com/bottlenecks/orasje-zupanja/",
+   "waitBa": {
+    "HR": "https://borderalarm.com/bottlenecks/orasje-zupanja/",
+    "BA": "https://borderalarm.com/bottlenecks/zupanja-orasje/"
+   }
   },
   {
    "id": "ba-brcko",
@@ -757,7 +1139,12 @@
    "url": "https://video-nadzor.bihamk.ba/videosurveillence/IZACIC.jpg",
    "source": "BIHAMK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/izacic-licko-petrovo-selo/"
+   "wait": "https://borderalarm.com/bottlenecks/izacic-licko-petrovo-selo/",
+   "waitBb": "https://balkanborders.com/sr/borders/licko-petrovo-selo/",
+   "waitBa": {
+    "HR": "https://borderalarm.com/bottlenecks/izacic-licko-petrovo-selo/",
+    "BA": "https://borderalarm.com/bottlenecks/licko-petrovo-selo-izacic/"
+   }
   },
   {
    "id": "ba-ivanica",
@@ -768,7 +1155,9 @@
    "type": "image",
    "url": "https://video-nadzor.bihamk.ba/videosurveillence/IVANICA.jpg",
    "source": "BIHAMK",
-   "refresh": 60
+   "refresh": 60,
+   "waitBb": "https://balkanborders.com/sr/borders/brgat/",
+   "wait": "https://balkanborders.com/sr/borders/brgat/"
   },
   {
    "id": "ba-sepak-bihamk",
@@ -780,7 +1169,12 @@
    "url": "https://video-nadzor.bihamk.ba/videosurveillence/SEPAK.jpg",
    "source": "BIHAMK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/sepak-trbusnica/"
+   "wait": "https://borderalarm.com/bottlenecks/sepak-trbusnica/",
+   "waitBb": "https://balkanborders.com/sr/borders/trbusnica/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/sepak-trbusnica/",
+    "BA": "https://borderalarm.com/bottlenecks/trbusnica-sepak/"
+   }
   },
   {
    "id": "ba-raca-bihamk",
@@ -792,7 +1186,12 @@
    "url": "https://video-nadzor.bihamk.ba/videosurveillence/RACAGP.jpg",
    "source": "BIHAMK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/"
+   "wait": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/",
+   "waitBb": "https://balkanborders.com/sr/borders/sremska-raca/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/bosanska-raca-sremska-raca/",
+    "BA": "https://borderalarm.com/bottlenecks/sremska-raca-bosanska-raca/"
+   }
   },
   {
    "id": "ba-gradiska-bihamk",
@@ -804,7 +1203,11 @@
    "url": "https://video-nadzor.bihamk.ba/videosurveillence/GRADISKA2.jpg",
    "source": "BIHAMK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/bosanska-gradiska-stara-gradiska/"
+   "wait": "https://borderalarm.com/bottlenecks/bosanska-gradiska-stara-gradiska/",
+   "waitBa": {
+    "HR": "https://borderalarm.com/bottlenecks/bosanska-gradiska-stara-gradiska/",
+    "BA": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/"
+   }
   },
   {
    "id": "hr-bajakovo-1",
@@ -816,7 +1219,12 @@
    "url": "https://www.hak.hr/info/kamere/1.jpg",
    "source": "HAK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/"
+   "wait": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/",
+   "waitBb": "https://balkanborders.com/sr/borders/bajakovo-batrovci/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/",
+    "HR": "https://borderalarm.com/bottlenecks/batrovci-bajakovo/"
+   }
   },
   {
    "id": "hr-bajakovo-2",
@@ -828,7 +1236,12 @@
    "url": "https://www.hak.hr/info/kamere/2.jpg",
    "source": "HAK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/"
+   "wait": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/",
+   "waitBb": "https://balkanborders.com/sr/borders/bajakovo-batrovci/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/",
+    "HR": "https://borderalarm.com/bottlenecks/batrovci-bajakovo/"
+   }
   },
   {
    "id": "hr-bajakovo-3",
@@ -840,7 +1253,12 @@
    "url": "https://www.hak.hr/info/kamere/3.jpg",
    "source": "HAK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/"
+   "wait": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/",
+   "waitBb": "https://balkanborders.com/sr/borders/bajakovo-batrovci/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/bajakovo-batrovci/",
+    "HR": "https://borderalarm.com/bottlenecks/batrovci-bajakovo/"
+   }
   },
   {
    "id": "hr-tovarnik-1",
@@ -852,7 +1270,12 @@
    "url": "https://www.hak.hr/info/kamere/419.jpg",
    "source": "HAK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/tovarnik-sid/"
+   "wait": "https://borderalarm.com/bottlenecks/tovarnik-sid/",
+   "waitBb": "https://balkanborders.com/sr/borders/tovarnik-sid/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/tovarnik-sid/",
+    "HR": "https://borderalarm.com/bottlenecks/sid-tovarnik/"
+   }
   },
   {
    "id": "hr-tovarnik-2",
@@ -864,7 +1287,12 @@
    "url": "https://www.hak.hr/info/kamere/420.jpg",
    "source": "HAK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/tovarnik-sid/"
+   "wait": "https://borderalarm.com/bottlenecks/tovarnik-sid/",
+   "waitBb": "https://balkanborders.com/sr/borders/tovarnik-sid/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/tovarnik-sid/",
+    "HR": "https://borderalarm.com/bottlenecks/sid-tovarnik/"
+   }
   },
   {
    "id": "hr-erdut-1",
@@ -875,7 +1303,9 @@
    "type": "image",
    "url": "https://www.hak.hr/info/kamere/415.jpg",
    "source": "HAK",
-   "refresh": 60
+   "refresh": 60,
+   "waitBb": "https://balkanborders.com/sr/borders/erdut/",
+   "wait": "https://balkanborders.com/sr/borders/erdut/"
   },
   {
    "id": "hr-erdut-2",
@@ -886,7 +1316,9 @@
    "type": "image",
    "url": "https://www.hak.hr/info/kamere/416.jpg",
    "source": "HAK",
-   "refresh": 60
+   "refresh": 60,
+   "waitBb": "https://balkanborders.com/sr/borders/erdut/",
+   "wait": "https://balkanborders.com/sr/borders/erdut/"
   },
   {
    "id": "hr-ilok-1",
@@ -897,7 +1329,9 @@
    "type": "image",
    "url": "https://www.hak.hr/info/kamere/417.jpg",
    "source": "HAK",
-   "refresh": 60
+   "refresh": 60,
+   "waitBb": "https://balkanborders.com/sr/borders/ilok/",
+   "wait": "https://balkanborders.com/sr/borders/ilok/"
   },
   {
    "id": "hr-ilok-2",
@@ -908,7 +1342,9 @@
    "type": "image",
    "url": "https://www.hak.hr/info/kamere/418.jpg",
    "source": "HAK",
-   "refresh": 60
+   "refresh": 60,
+   "waitBb": "https://balkanborders.com/sr/borders/ilok/",
+   "wait": "https://balkanborders.com/sr/borders/ilok/"
   },
   {
    "id": "hr-stara-gradiska-1",
@@ -920,7 +1356,11 @@
    "url": "https://www.hak.hr/info/kamere/59.jpg",
    "source": "HAK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/"
+   "wait": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/",
+    "HR": "https://borderalarm.com/bottlenecks/bosanska-gradiska-stara-gradiska/"
+   }
   },
   {
    "id": "hr-stara-gradiska-2",
@@ -932,7 +1372,11 @@
    "url": "https://www.hak.hr/info/kamere/60.jpg",
    "source": "HAK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/"
+   "wait": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/stara-gradiska-bosanska-gradiska/",
+    "HR": "https://borderalarm.com/bottlenecks/bosanska-gradiska-stara-gradiska/"
+   }
   },
   {
    "id": "hr-karasovici-1",
@@ -944,7 +1388,11 @@
    "url": "https://www.hak.hr/info/kamere/197.jpg",
    "source": "HAK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/karasovici-debeli-brijeg/"
+   "wait": "https://borderalarm.com/bottlenecks/karasovici-debeli-brijeg/",
+   "waitBa": {
+    "ME": "https://borderalarm.com/bottlenecks/karasovici-debeli-brijeg/",
+    "HR": "https://borderalarm.com/bottlenecks/debeli-brijeg-karasovici/"
+   }
   },
   {
    "id": "hr-karasovici-2",
@@ -956,7 +1404,11 @@
    "url": "https://www.hak.hr/info/kamere/198.jpg",
    "source": "HAK",
    "refresh": 60,
-   "wait": "https://borderalarm.com/bottlenecks/karasovici-debeli-brijeg/"
+   "wait": "https://borderalarm.com/bottlenecks/karasovici-debeli-brijeg/",
+   "waitBa": {
+    "ME": "https://borderalarm.com/bottlenecks/karasovici-debeli-brijeg/",
+    "HR": "https://borderalarm.com/bottlenecks/debeli-brijeg-karasovici/"
+   }
   },
   {
    "id": "hr-bregana-1",
@@ -1012,7 +1464,12 @@
    "url": "https://streaming1.neotel.net.mk/stream/tabanovce.m3u8",
    "source": "JP Državni putevi (Neotel)",
    "referer": "https://roads.org.mk/",
-   "wait": "https://borderalarm.com/bottlenecks/tabanovce-presevo/"
+   "wait": "https://borderalarm.com/bottlenecks/tabanovce-presevo/",
+   "waitBb": "https://balkanborders.com/sr/borders/tabanovce-presevo/",
+   "waitBa": {
+    "RS": "https://borderalarm.com/bottlenecks/tabanovce-presevo/",
+    "MK": "https://borderalarm.com/bottlenecks/presevo-tabanovce/"
+   }
   },
   {
    "id": "mk-blace",
@@ -1024,7 +1481,12 @@
    "url": "https://streaming1.neotel.net.mk/stream/blace.m3u8",
    "source": "JP Državni putevi (Neotel)",
    "referer": "https://roads.org.mk/",
-   "wait": "https://borderalarm.com/bottlenecks/blace-hani-i-elezit/"
+   "wait": "https://borderalarm.com/bottlenecks/blace-hani-i-elezit/",
+   "waitBb": "https://balkanborders.com/sr/borders/blace-hani-i-elezit/",
+   "waitBa": {
+    "XK": "https://borderalarm.com/bottlenecks/blace-hani-i-elezit/",
+    "MK": "https://borderalarm.com/bottlenecks/hani-i-elezit-blace/"
+   }
   },
   {
    "id": "mk-deve-bair",
@@ -1036,7 +1498,11 @@
    "url": "https://streaming1.neotel.net.mk/stream/deve_bair.m3u8",
    "source": "JP Državni putevi (Neotel)",
    "referer": "https://roads.org.mk/",
-   "wait": "https://borderalarm.com/bottlenecks/deve-bair-gyueshevo/"
+   "wait": "https://borderalarm.com/bottlenecks/deve-bair-gyueshevo/",
+   "waitBa": {
+    "BG": "https://borderalarm.com/bottlenecks/deve-bair-gyueshevo/",
+    "MK": "https://borderalarm.com/bottlenecks/gyueshevo-deve-bair/"
+   }
   },
   {
    "id": "mk-bogorodica",
@@ -1048,7 +1514,11 @@
    "url": "https://streaming1.neotel.net.mk/stream/bogorodica.m3u8",
    "source": "JP Državni putevi (Neotel)",
    "referer": "https://roads.org.mk/",
-   "wait": "https://borderalarm.com/bottlenecks/bogorodica-evzoni/"
+   "wait": "https://borderalarm.com/bottlenecks/bogorodica-evzoni/",
+   "waitBa": {
+    "GR": "https://borderalarm.com/bottlenecks/bogorodica-evzoni/",
+    "MK": "https://borderalarm.com/bottlenecks/evzoni-bogorodica/"
+   }
   },
   {
    "id": "mk-dojran",
@@ -1071,7 +1541,11 @@
    "url": "https://streaming1.neotel.net.mk/stream/medzitlija.m3u8",
    "source": "JP Državni putevi (Neotel)",
    "referer": "https://roads.org.mk/",
-   "wait": "https://borderalarm.com/bottlenecks/medzitlija-niki/"
+   "wait": "https://borderalarm.com/bottlenecks/medzitlija-niki/",
+   "waitBa": {
+    "GR": "https://borderalarm.com/bottlenecks/medzitlija-niki/",
+    "MK": "https://borderalarm.com/bottlenecks/niki-medzitlija/"
+   }
   },
   {
    "id": "mk-kafasan",
@@ -1083,7 +1557,11 @@
    "url": "https://streaming1.neotel.net.mk/stream/kafasan.m3u8",
    "source": "JP Državni putevi (Neotel)",
    "referer": "https://roads.org.mk/",
-   "wait": "https://borderalarm.com/bottlenecks/kjafasan-qafe-thane/"
+   "wait": "https://borderalarm.com/bottlenecks/kjafasan-qafe-thane/",
+   "waitBa": {
+    "AL": "https://borderalarm.com/bottlenecks/kjafasan-qafe-thane/",
+    "MK": "https://borderalarm.com/bottlenecks/qafe-thane-kjafasan/"
+   }
   },
   {
    "id": "bg-kulata-ulaz",
@@ -1160,7 +1638,12 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/backi-vinogradi-asotthalom/",
    "wait": "https://borderalarm.com/bottlenecks/backi-vinogradi-asotthalom/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/backi-vinogradi/",
+   "waitBa": {
+    "HU": "https://borderalarm.com/bottlenecks/backi-vinogradi-asotthalom/",
+    "RS": "https://borderalarm.com/bottlenecks/asotthalom-backi-vinogradi/"
+   }
   },
   {
    "id": "wait-horgos-2-roszke-2-2",
@@ -1171,7 +1654,12 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/horgos-2-roszke-2-2/",
    "wait": "https://borderalarm.com/bottlenecks/horgos-2-roszke-2-2/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/horgos-ii/",
+   "waitBa": {
+    "HU": "https://borderalarm.com/bottlenecks/horgos-2-roszke-2-2/",
+    "RS": "https://borderalarm.com/bottlenecks/roszke-2-horgos-2/"
+   }
   },
   {
    "id": "wait-rabe-hataratkelohely-kubekhaza",
@@ -1182,7 +1670,48 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/rabe-hataratkelohely-kubekhaza/",
    "wait": "https://borderalarm.com/bottlenecks/rabe-hataratkelohely-kubekhaza/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/rabe/",
+   "waitBa": {
+    "HU": "https://borderalarm.com/bottlenecks/rabe-hataratkelohely-kubekhaza/",
+    "RS": "https://borderalarm.com/bottlenecks/hataratkelohely-kubekhaza-rabe/"
+   }
+  },
+  {
+   "id": "wait-backi-breg",
+   "country": "RS",
+   "neighbor": "HU",
+   "crossing": "Bački Breg / Hercegszántó",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/backi-breg/",
+   "wait": "https://balkanborders.com/sr/borders/backi-breg/",
+   "waitBb": "https://balkanborders.com/sr/borders/backi-breg/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-bajmok",
+   "country": "RS",
+   "neighbor": "HU",
+   "crossing": "Bajmok / Bácsalmás",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/bajmok/",
+   "wait": "https://balkanborders.com/sr/borders/bajmok/",
+   "waitBb": "https://balkanborders.com/sr/borders/bajmok/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-rastina",
+   "country": "RS",
+   "neighbor": "HU",
+   "crossing": "Rastina / Bácsszentgyörgy",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/rastina/",
+   "wait": "https://balkanborders.com/sr/borders/rastina/",
+   "waitBb": "https://balkanborders.com/sr/borders/rastina/",
+   "source": "Balkan Borders"
   },
   {
    "id": "wait-srpska-crnja-jimbolia",
@@ -1193,7 +1722,12 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/srpska-crnja-jimbolia/",
    "wait": "https://borderalarm.com/bottlenecks/srpska-crnja-jimbolia/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/srpska-crnja/",
+   "waitBa": {
+    "RO": "https://borderalarm.com/bottlenecks/srpska-crnja-jimbolia/",
+    "RS": "https://borderalarm.com/bottlenecks/jimbolia-srpska-crnja/"
+   }
   },
   {
    "id": "wait-nakovo-lunga",
@@ -1204,7 +1738,12 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/nakovo-lunga/",
    "wait": "https://borderalarm.com/bottlenecks/nakovo-lunga/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/nakovo/",
+   "waitBa": {
+    "RO": "https://borderalarm.com/bottlenecks/nakovo-lunga/",
+    "RS": "https://borderalarm.com/bottlenecks/lunga-nakovo/"
+   }
   },
   {
    "id": "wait-kaluderovo-naidas",
@@ -1215,7 +1754,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/kaluderovo-naidas/",
    "wait": "https://borderalarm.com/bottlenecks/kaluderovo-naidas/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "RO": "https://borderalarm.com/bottlenecks/kaluderovo-naidas/",
+    "RS": "https://borderalarm.com/bottlenecks/naidas-kaluderovo/"
+   }
   },
   {
    "id": "wait-derdap-1-portille-de-fier-1",
@@ -1226,7 +1769,12 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/derdap-1-portille-de-fier-1/",
    "wait": "https://borderalarm.com/bottlenecks/derdap-1-portille-de-fier-1/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/djerdap-1/",
+   "waitBa": {
+    "RO": "https://borderalarm.com/bottlenecks/derdap-1-portille-de-fier-1/",
+    "RS": "https://borderalarm.com/bottlenecks/portille-de-fier-1-derdap-1/"
+   }
   },
   {
    "id": "wait-derdap-2-portille-de-fier-2",
@@ -1237,7 +1785,33 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/derdap-2-portille-de-fier-2/",
    "wait": "https://borderalarm.com/bottlenecks/derdap-2-portille-de-fier-2/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "RO": "https://borderalarm.com/bottlenecks/derdap-2-portille-de-fier-2/",
+    "RS": "https://borderalarm.com/bottlenecks/portille-de-fier-2-derdap-2/"
+   }
+  },
+  {
+   "id": "wait-jasa-tomic",
+   "country": "RS",
+   "neighbor": "RO",
+   "crossing": "Jaša Tomić / Foeni",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/jasa-tomic/",
+   "wait": "https://balkanborders.com/sr/borders/jasa-tomic/",
+   "waitBb": "https://balkanborders.com/sr/borders/jasa-tomic/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-vrbica-valcani",
+   "country": "RS",
+   "neighbor": "RO",
+   "crossing": "Vrbica / Vălcani",
+   "direction": "",
+   "type": "wait",
+   "hours": "07:00–19:00",
+   "source": ""
   },
   {
    "id": "wait-strezimirovci-srb-strezimirovci-bg",
@@ -1248,7 +1822,34 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/strezimirovci-srb-strezimirovci-bg/",
    "wait": "https://borderalarm.com/bottlenecks/strezimirovci-srb-strezimirovci-bg/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/strezimirovci/",
+   "waitBa": {
+    "BG": "https://borderalarm.com/bottlenecks/strezimirovci-srb-strezimirovci-bg/",
+    "RS": "https://borderalarm.com/bottlenecks/strezimirovci-bg-strezimirovci-srb/"
+   }
+  },
+  {
+   "id": "wait-ribarci",
+   "country": "RS",
+   "neighbor": "BG",
+   "crossing": "Ribarci / Oltomanci",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/ribarci/",
+   "wait": "https://balkanborders.com/sr/borders/ribarci/",
+   "waitBb": "https://balkanborders.com/sr/borders/ribarci/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-mokranje-bregovo",
+   "country": "RS",
+   "neighbor": "BG",
+   "crossing": "Mokranje / Bregovo",
+   "direction": "",
+   "type": "wait",
+   "hours": "00:00–24:00",
+   "source": ""
   },
   {
    "id": "wait-merdare-merdare-2",
@@ -1259,7 +1860,12 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/merdare-merdare-2/",
    "wait": "https://borderalarm.com/bottlenecks/merdare-merdare-2/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/merdare/",
+   "waitBa": {
+    "XK": "https://borderalarm.com/bottlenecks/merdare-merdare-2/",
+    "RS": "https://borderalarm.com/bottlenecks/merdare-merdare/"
+   }
   },
   {
    "id": "wait-jarinje-jarinja",
@@ -1270,7 +1876,12 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/jarinje-jarinja/",
    "wait": "https://borderalarm.com/bottlenecks/jarinje-jarinja/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/jarinje/",
+   "waitBa": {
+    "XK": "https://borderalarm.com/bottlenecks/jarinje-jarinja/",
+    "RS": "https://borderalarm.com/bottlenecks/jarinja-jarinje/"
+   }
   },
   {
    "id": "wait-mutivode-mutivode",
@@ -1281,7 +1892,12 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/mutivode-mutivode/",
    "wait": "https://borderalarm.com/bottlenecks/mutivode-mutivode/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/mutivode/",
+   "waitBa": {
+    "XK": "https://borderalarm.com/bottlenecks/mutivode-mutivode/",
+    "RS": "https://borderalarm.com/bottlenecks/mutivode-mutivode-2/"
+   }
   },
   {
    "id": "wait-konculj-dheu-i-bardhe",
@@ -1292,7 +1908,36 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/konculj-dheu-i-bardhe/",
    "wait": "https://borderalarm.com/bottlenecks/konculj-dheu-i-bardhe/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/dheu-i-bardhe/",
+   "waitBa": {
+    "XK": "https://borderalarm.com/bottlenecks/konculj-dheu-i-bardhe/",
+    "RS": "https://borderalarm.com/bottlenecks/dheu-i-bardhe-konculj/"
+   }
+  },
+  {
+   "id": "wait-bernjak",
+   "country": "RS",
+   "neighbor": "XK",
+   "crossing": "Brnjak",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/bernjak/",
+   "wait": "https://balkanborders.com/sr/borders/bernjak/",
+   "waitBb": "https://balkanborders.com/sr/borders/bernjak/",
+   "source": "Balkan Borders"
+  },
+  {
+   "id": "wait-mucibabe",
+   "country": "RS",
+   "neighbor": "XK",
+   "crossing": "Depce / Mučibaba",
+   "direction": "",
+   "type": "wait",
+   "url": "https://balkanborders.com/sr/borders/mucibabe/",
+   "wait": "https://balkanborders.com/sr/borders/mucibabe/",
+   "waitBb": "https://balkanborders.com/sr/borders/mucibabe/",
+   "source": "Balkan Borders"
   },
   {
    "id": "wait-vinjani-donji-gorica",
@@ -1303,7 +1948,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/vinjani-donji-gorica/",
    "wait": "https://borderalarm.com/bottlenecks/vinjani-donji-gorica/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "BA": "https://borderalarm.com/bottlenecks/vinjani-donji-gorica/",
+    "HR": "https://borderalarm.com/bottlenecks/gorica-vinjani-donji/"
+   }
   },
   {
    "id": "wait-kula-rozaje-kulle",
@@ -1314,7 +1963,12 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/kula-rozaje-kulle/",
    "wait": "https://borderalarm.com/bottlenecks/kula-rozaje-kulle/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/kulle/",
+   "waitBa": {
+    "XK": "https://borderalarm.com/bottlenecks/kula-rozaje-kulle/",
+    "ME": "https://borderalarm.com/bottlenecks/kulle-kula-rozaje/"
+   }
   },
   {
    "id": "wait-bozaj-hani-i-hotit",
@@ -1325,7 +1979,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/bozaj-hani-i-hotit/",
    "wait": "https://borderalarm.com/bottlenecks/bozaj-hani-i-hotit/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "AL": "https://borderalarm.com/bottlenecks/bozaj-hani-i-hotit/",
+    "ME": "https://borderalarm.com/bottlenecks/hani-i-hotit-bozaj/"
+   }
   },
   {
    "id": "wait-sukobin-muriqan",
@@ -1336,7 +1994,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/sukobin-muriqan/",
    "wait": "https://borderalarm.com/bottlenecks/sukobin-muriqan/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "AL": "https://borderalarm.com/bottlenecks/sukobin-muriqan/",
+    "ME": "https://borderalarm.com/bottlenecks/muriqan-sukobin/"
+   }
   },
   {
    "id": "wait-delchevo-logodhaz",
@@ -1347,7 +2009,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/delchevo-logodhaz/",
    "wait": "https://borderalarm.com/bottlenecks/delchevo-logodhaz/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "BG": "https://borderalarm.com/bottlenecks/delchevo-logodhaz/",
+    "MK": "https://borderalarm.com/bottlenecks/logodhaz-delchevo/"
+   }
   },
   {
    "id": "wait-nagylak-nadlac",
@@ -1358,7 +2024,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/nagylak-nadlac/",
    "wait": "https://borderalarm.com/bottlenecks/nagylak-nadlac/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "RO": "https://borderalarm.com/bottlenecks/nagylak-nadlac/",
+    "HU": "https://borderalarm.com/bottlenecks/nadlac-nagylak/"
+   }
   },
   {
    "id": "wait-csanadpalota-nadlac-2",
@@ -1369,7 +2039,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/csanadpalota-nadlac-2/",
    "wait": "https://borderalarm.com/bottlenecks/csanadpalota-nadlac-2/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "RO": "https://borderalarm.com/bottlenecks/csanadpalota-nadlac-2/",
+    "HU": "https://borderalarm.com/bottlenecks/nadlac-2-csanadpalota/"
+   }
   },
   {
    "id": "wait-artand-bors",
@@ -1380,7 +2054,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/artand-bors/",
    "wait": "https://borderalarm.com/bottlenecks/artand-bors/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "RO": "https://borderalarm.com/bottlenecks/artand-bors/",
+    "HU": "https://borderalarm.com/bottlenecks/bors-artand/"
+   }
   },
   {
    "id": "wait-nagykereki-bors-2",
@@ -1391,7 +2069,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/nagykereki-bors-2/",
    "wait": "https://borderalarm.com/bottlenecks/nagykereki-bors-2/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "RO": "https://borderalarm.com/bottlenecks/nagykereki-bors-2/",
+    "HU": "https://borderalarm.com/bottlenecks/bors-2-nagykereki/"
+   }
   },
   {
    "id": "wait-vermice-ks-vermice-al",
@@ -1402,7 +2084,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/vermice-ks-vermice-al/",
    "wait": "https://borderalarm.com/bottlenecks/vermice-ks-vermice-al/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "AL": "https://borderalarm.com/bottlenecks/vermice-ks-vermice-al/",
+    "XK": "https://borderalarm.com/bottlenecks/vermice-al-vermice-ks/"
+   }
   },
   {
    "id": "wait-qafe-morine-ks-qafe-morine-al",
@@ -1413,7 +2099,12 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/qafe-morine-ks-qafe-morine-al/",
    "wait": "https://borderalarm.com/bottlenecks/qafe-morine-ks-qafe-morine-al/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "Balkan Borders / BorderAlarm",
+   "waitBb": "https://balkanborders.com/sr/borders/qafe-e-morines/",
+   "waitBa": {
+    "AL": "https://borderalarm.com/bottlenecks/qafe-morine-ks-qafe-morine-al/",
+    "XK": "https://borderalarm.com/bottlenecks/qafe-morine-al-qafe-morine-ks/"
+   }
   },
   {
    "id": "wait-kakavije-kakavia",
@@ -1424,7 +2115,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/kakavije-kakavia/",
    "wait": "https://borderalarm.com/bottlenecks/kakavije-kakavia/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "GR": "https://borderalarm.com/bottlenecks/kakavije-kakavia/",
+    "AL": "https://borderalarm.com/bottlenecks/kakavia-kakavije/"
+   }
   },
   {
    "id": "wait-kapitan-andreewo-kapikule",
@@ -1435,7 +2130,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/kapitan-andreewo-kapikule/",
    "wait": "https://borderalarm.com/bottlenecks/kapitan-andreewo-kapikule/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "TR": "https://borderalarm.com/bottlenecks/kapitan-andreewo-kapikule/",
+    "BG": "https://borderalarm.com/bottlenecks/kapikule-kapitan-andreewo/"
+   }
   },
   {
    "id": "wait-kipi-ipsala",
@@ -1446,7 +2145,11 @@
    "type": "wait",
    "url": "https://borderalarm.com/bottlenecks/kipi-ipsala/",
    "wait": "https://borderalarm.com/bottlenecks/kipi-ipsala/",
-   "source": "BorderAlarm (samo čekanje)"
+   "source": "BorderAlarm",
+   "waitBa": {
+    "TR": "https://borderalarm.com/bottlenecks/kipi-ipsala/",
+    "GR": "https://borderalarm.com/bottlenecks/ipsala-kipi/"
+   }
   }
  ]
 }

@@ -3,6 +3,11 @@ package rs.granicne.kamere;
 import org.json.JSONException;
 import org.json.JSONObject;
 
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.Map;
+
 /** One camera: a live video stream (HLS) or a still image that refreshes. */
 public final class Camera {
 
@@ -22,12 +27,16 @@ public final class Camera {
     public final String source;
     public final int refreshSeconds; // for still images
     public final long deadSize;      // byte size of the source's "no signal" picture, 0 = unknown
-    public final String wait;        // web page with the waiting time ("" = none)
+    public final String wait;        // web page with the waiting time ("" = none); used by app 1.0.2 and older lists
+    public final String waitBb;      // Balkan Borders page of the crossing ("" = none)
+    public final Map<String, String> waitBa; // BorderAlarm pages by the country one is entering
+    public final String hours;       // opening hours, when no site gives them ("" = unknown)
     public final boolean custom;
 
     public Camera(String id, String country, String neighbor, String crossing, String direction,
                   String type, String url, String referer, String source,
-                  int refreshSeconds, long deadSize, String wait, boolean custom) {
+                  int refreshSeconds, long deadSize, String wait,
+                  String waitBb, Map<String, String> waitBa, String hours, boolean custom) {
         this.id = id;
         this.country = nz(country).toUpperCase();
         this.neighbor = nz(neighbor).toUpperCase();
@@ -40,6 +49,9 @@ public final class Camera {
         this.refreshSeconds = refreshSeconds > 0 ? refreshSeconds : 30;
         this.deadSize = deadSize;
         this.wait = nz(wait);
+        this.waitBb = nz(waitBb);
+        this.waitBa = waitBa;
+        this.hours = nz(hours);
         this.custom = custom;
     }
 
@@ -48,7 +60,16 @@ public final class Camera {
     }
 
     public static Camera fromJson(JSONObject o, boolean custom) throws JSONException {
-        String url = o.getString("url");
+        // a crossing without a camera may have no page at all (only its opening hours)
+        String url = TYPE_WAIT.equals(o.optString("type")) ? o.optString("url", "") : o.getString("url");
+        Map<String, String> ba = new HashMap<>();
+        JSONObject pages = o.optJSONObject("waitBa");
+        if (pages != null) {
+            for (Iterator<String> it = pages.keys(); it.hasNext(); ) {
+                String into = it.next();
+                ba.put(into, pages.getString(into));
+            }
+        }
         // "name" is accepted too, for lists written in the first format
         String crossing = o.has("crossing") ? o.getString("crossing") : o.getString("name");
         return new Camera(o.getString("id"),
@@ -63,6 +84,9 @@ public final class Camera {
                 o.optInt("refresh", 30),
                 o.optLong("deadSize", 0),
                 o.optString("wait", ""),
+                o.optString("waitBb", ""),
+                Collections.unmodifiableMap(ba),
+                o.optString("hours", ""),
                 custom);
     }
 
@@ -100,7 +124,7 @@ public final class Camera {
     }
 
     public boolean hasWait() {
-        return !wait.isEmpty();
+        return !wait.isEmpty() || !waitBb.isEmpty() || !waitBa.isEmpty();
     }
 
     public boolean isImage() {

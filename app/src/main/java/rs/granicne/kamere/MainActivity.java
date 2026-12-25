@@ -194,7 +194,8 @@ public class MainActivity extends Activity implements CameraPanel.Listener {
             Camera current = panels[i].getCamera();
             boolean same = fresh == null ? current == null
                     : current != null && fresh.id.equals(current.id) && fresh.url.equals(current.url)
-                      && fresh.referer.equals(current.referer) && fresh.type.equals(current.type);
+                      && fresh.referer.equals(current.referer) && fresh.type.equals(current.type)
+                      && fresh.waitBb.equals(current.waitBb) && fresh.waitBa.equals(current.waitBa);
             if (!same) panels[i].setCamera(fresh);
         }
     }
@@ -252,8 +253,7 @@ public class MainActivity extends Activity implements CameraPanel.Listener {
         Camera c = panel.getCamera();
         if (c == null || !c.hasWait()) return;
         Intent i = new Intent(this, WaitActivity.class);
-        i.putExtra(WaitActivity.EXTRA_URL, c.wait);
-        i.putExtra(WaitActivity.EXTRA_TITLE, c.crossing);
+        i.putExtra(WaitActivity.EXTRA_CAMERA, c.id);
         startActivity(i);
     }
 
@@ -385,7 +385,8 @@ public class MainActivity extends Activity implements CameraPanel.Listener {
                         return;
                     }
                     Camera c = new Camera("custom-" + System.currentTimeMillis(), "", "", n, "",
-                            Camera.guessType(u), u, "", "moja kamera", 30, 0, "", true);
+                            Camera.guessType(u), u, "", "moja kamera", 30, 0, "",
+                            "", java.util.Collections.emptyMap(), "", true);
                     repo.addCustom(c);
                     dialog.dismiss();
                     askWhereToShow(c);
@@ -461,7 +462,8 @@ public class MainActivity extends Activity implements CameraPanel.Listener {
                         + "• Drži prst na setu da mu promeniš naziv.\n"
                         + "\u2022 Dodirni sliku: \u010dekanje na granici ili druga kamera.\n"
                         + "\u2022 Okruglo dugme \u26F6 na slici: ceo ekran.\n"
-                        + "\u2022 \u010cekanje: BorderAlarm.com (prijave putnika i procena).\n"
+                        + "\u2022 \u010cekanje: Balkan Borders (podaci grani\u010dnih "
+                        + "slu\u017ebi) i BorderAlarm (prijave putnika). Dodirni naziv sajta da ga otvori\u0161.\n"
                         + "• Makedonske kamere kasne oko 1–2 minuta, a slike iz BiH "
                         + "se osvežavaju jednom u minutu.")
                 .setPositiveButton("U redu", null)

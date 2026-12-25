@@ -292,7 +292,8 @@ public class PickerActivity extends Activity {
                 boolean sel = c.id.equals(currentId);
                 String label;
                 if (c.isWaitOnly()) {
-                    label = "\u23F1 nema kamere \u2013 samo \u010dekanje";
+                    label = c.hasWait() ? "\u23F1 nema kamere \u2013 samo \u010dekanje"
+                            : "nema kamere ni podataka o \u010dekanju";
                 } else {
                     String kind = c.isImage() ? "  \uD83D\uDDBC\uFE0F slika" : "  \uD83C\uDFA5 video";
                     label = (c.direction.isEmpty() ? "kamera" : c.direction) + kind;

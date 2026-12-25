@@ -28,8 +28,23 @@ Novi unos izgleda ovako (zarez između unosa):
 - `refresh`: na koliko sekundi se slika osvežava (samo za `image`)
 - `deadSize`: veličina slike „nema signala“ u bajtovima, da se takva kamera sakrije
 - `referer`: stranica sa koje kamera inače radi (neki sajtovi to traže)
-- `wait`: stranica sa vremenom čekanja (BorderAlarm) za taj prelaz; daje dugme „Čekanje“
-- `type: "wait"`: prelaz bez kamere, kartica prikazuje samo čekanje
+- `waitBb`: stranica prelaza na sajtu Balkan Borders
+- `waitBa`: stranice na sajtu BorderAlarm, po državi u koju se **ulazi**, npr.
+  `{ "RS": ".../roszke-horgos/", "HU": ".../horgos-roszke/" }`
+- `wait`: jedna stranica sa čekanjem, samo za aplikacije do verzije 1.0.2
+- `type: "wait"`: prelaz bez kamere, kartica prikazuje samo čekanje (`url` nije obavezan)
+- `hours`: radno vreme, ako ga sajtovi ne objavljuju
+
+## Kako se bira čekanje
+
+Za svaki smer posebno, samo za putnička vozila i samo za prelaz koji je otvoren na ekranu:
+
+1. konkretan podatak sa **Balkan Borders** (npr. „2 h“)
+2. ako ga nema, ili piše samo opšte „do 30 min“: prijava sa **BorderAlarm** ne starija od 3 sata
+3. ako nema ni nje: „do 30 min“, a ako nema ničega: „Nema podataka o čekanju“
+
+Podaci se čitaju sa samih stranica (`WaitData.java`). Ako neki sajt promeni izgled,
+taj izvor više ne daje broj i tu klasu treba prilagoditi.
 
 Aplikacija pri otvaranju spiska sama proverava koje kamere trenutno rade i prikazuje samo njih.
 
@@ -44,7 +59,7 @@ U meniju aplikacije: **Dodaj svoju kameru**. One se čuvaju samo na tom telefonu
 - BiH: AMSRS (gp.satwork.net), BIHAMK
 - Hrvatska: HAK, https://www.hak.hr
 - Bugarska: Agencija za puteve; Moldavija: Carina
-- Čekanje na granicama: https://borderalarm.com
+- Čekanje na granicama: https://balkanborders.com i https://borderalarm.com
 
 ## Tehnički
 
